@@ -1,0 +1,16 @@
+{
+    "name": "ShatteredRealms.Game",
+    "rootNamespace": "ShatteredRealms.Game",
+    "references": [
+        "ShatteredRealms.Sim"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
